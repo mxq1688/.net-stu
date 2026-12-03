@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "+RHteboka/Q=",
+  "success": true,
+  "projectFilePath": "/Users/meng/stu/dotnet-stu/Languages/FSharp/WebApi/WebApi.fsproj",
+  "expectedPackageFiles": [
+    "/Users/meng/.nuget/packages/fsharp.core/10.1.404/fsharp.core.10.1.404.nupkg.sha512"
+  ],
+  "logs": []
+}

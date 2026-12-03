@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="Blazor/Blazor.csproj" />
+  <Project Path="ClassLib/ClassLib.csproj" />
+  <Project Path="Console/Console.csproj" />
+  <Project Path="Grpc/Grpc.csproj" />
+  <Project Path="Maui/Maui.csproj" />
+  <Project Path="Mvc/Mvc.csproj" />
+  <Project Path="WebApi/WebApi.csproj" />
+  <Project Path="WinForms/WinForms.csproj" />
+  <Project Path="Worker/Worker.csproj" />
+  <Project Path="Wpf/Wpf.csproj" />
+  <Project Path="XUnit/XUnit.csproj" />
+</Solution>

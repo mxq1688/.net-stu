@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "dgSpecHash": "veIY8uhw2vw=",
+  "success": false,
+  "projectFilePath": "/Users/meng/stu/dotnet-stu/Languages/FSharp/XUnit/XUnit.fsproj",
+  "expectedPackageFiles": [
+    "/Users/meng/.nuget/packages/coverlet.collector/6.0.4/coverlet.collector.6.0.4.nupkg.sha512",
+    "/Users/meng/.nuget/packages/fsharp.core/10.1.404/fsharp.core.10.1.404.nupkg.sha512",
+    "/Users/meng/.nuget/packages/microsoft.codecoverage/17.14.1/microsoft.codecoverage.17.14.1.nupkg.sha512",
+    "/Users/meng/.nuget/packages/microsoft.net.test.sdk/17.14.1/microsoft.net.test.sdk.17.14.1.nupkg.sha512",
+    "/Users/meng/.nuget/packages/microsoft.testplatform.objectmodel/17.14.1/microsoft.testplatform.objectmodel.17.14.1.nupkg.sha512",
+    "/Users/meng/.nuget/packages/microsoft.testplatform.testhost/17.14.1/microsoft.testplatform.testhost.17.14.1.nupkg.sha512",
+    "/Users/meng/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512",
+    "/Users/meng/.nuget/packages/xunit.runner.visualstudio/3.1.4/xunit.runner.visualstudio.3.1.4.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1108",
+      "level": "Error",
+      "message": "检测到循环。 \n  XUnit -> xunit (>= 2.9.3).",
+      "projectPath": "/Users/meng/stu/dotnet-stu/Languages/FSharp/XUnit/XUnit.fsproj",
+      "filePath": "/Users/meng/stu/dotnet-stu/Languages/FSharp/XUnit/XUnit.fsproj",
+      "libraryId": "xunit",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

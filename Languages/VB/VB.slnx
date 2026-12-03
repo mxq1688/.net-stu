@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ClassLib/ClassLib.vbproj" />
+  <Project Path="Console/Console.vbproj" />
+  <Project Path="WinForms/WinForms.vbproj" />
+  <Project Path="Wpf/Wpf.vbproj" />
+  <Project Path="XUnit/XUnit.vbproj" />
+</Solution>

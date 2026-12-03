@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ClassLib/ClassLib.fsproj" />
+  <Project Path="Console/Console.fsproj" />
+  <Project Path="Mvc/Mvc.fsproj" />
+  <Project Path="WebApi/WebApi.fsproj" />
+  <Project Path="Worker/Worker.fsproj" />
+  <Project Path="XUnit/XUnit.fsproj" />
+</Solution>
