@@ -1,49 +1,43 @@
-# C# 项目
+# C# 语法练习
 
-用 C# 创建的 11 种 .NET 项目，解决方案文件为 [CSharp.slnx](CSharp.slnx)。
+参考 Python 学习目录结构，按主题编号组织，每个目录一个可运行的演示文件。
 
-## 解决方案文件（slnx）
-
-[CSharp.slnx](CSharp.slnx) 是解决方案文件（`.sln` 的新格式），本质是一份项目清单，列出本目录的 11 个项目。作用：
-
-- IDE 打开它，一次加载全部项目，不用逐个打开文件夹
-- 对整组项目执行构建、测试等命令，如 `dotnet build CSharp.slnx`
-- 统一管理项目之间的引用关系
-
-它不影响项目独立运行：每个项目有自己的 `.csproj`，单独也能编译、运行；删掉 slnx 不影响任何项目。
-
-## 项目说明
-
-- **Console**：[Console/Program.cs](Console/Program.cs)，控制台程序，输出 `Hello, World!`
-- **ClassLib**：[ClassLib/Class1.cs](ClassLib/Class1.cs)，类库，不能直接运行，供其他项目引用
-- **WebApi**：[WebApi/Program.cs](WebApi/Program.cs)，最小 API 服务，运行后访问 `/weatherforecast`
-- **Mvc**：[Mvc/Program.cs](Mvc/Program.cs)，MVC 网站，页面在 `Mvc/Views/`
-- **Blazor**：`Blazor/Components/Pages/`，交互式 Web 应用，页面为 `.razor` 组件
-- **Grpc**：接口定义在 `Grpc/Protos/`，实现在 `Grpc/Services/`
-- **Worker**：[Worker/Worker.cs](Worker/Worker.cs)，后台服务，按周期循环执行
-- **Wpf**：[Wpf/MainWindow.xaml](Wpf/MainWindow.xaml)，Windows 桌面应用
-- **WinForms**：[WinForms/Form1.cs](WinForms/Form1.cs)，Windows 桌面应用
-- **Maui**：[Maui/MainPage.xaml](Maui/MainPage.xaml)，跨平台 App（Android / iOS / macOS / Windows）
-- **XUnit**：[XUnit/UnitTest1.cs](XUnit/UnitTest1.cs)，单元测试
-
-## 运行
-
-三种常用命令，按项目类型选：
-
-- `dotnet run --project <项目文件>`：**编译并启动程序**，用于 Console / WebApi / Mvc / Blazor / Wpf / WinForms / Maui / Worker / Grpc（有入口可执行）
-- `dotnet test <项目文件>`：**编译并跑测试用例**，用于 XUnit / NUnit / MSTest（测试项目，runner 自动发现 `[Fact]` 等标记）
-- `dotnet build <项目文件>`：**只编译不运行**，用于任何项目（包括 ClassLib，它没有入口，只能 build）
-
-示例：
+## 快速开始
 
 ```bash
-dotnet run --project Console/Console.csproj
-dotnet test XUnit/XUnit.csproj
-dotnet build ClassLib/ClassLib.csproj
+cd Languages/CSharp
+dotnet run                       # 跑全部 9 节
+dotnet run --project 01-basics/Basics.cs   # 跑某节（先在 Program.cs 里只保留那一节的调用）
 ```
 
-## 本机限制（macOS）
+## 目录
 
-- **WPF / WinForms** 目标框架为 `net10.0-windows`，只能生成、不能编译运行
-- **MAUI** 需先执行 `sudo dotnet workload install maui`
-- 不要整体构建 `CSharp.slnx`：包含上述项目会编译失败，按单个项目构建即可
+| 目录 | 主题 | 核心内容 |
+|------|------|----------|
+| 01-basics | 基础语法 | 变量、类型转换、运算符、字符串插值、if/for/while、模式匹配 |
+| 02-data-structures | 数据结构 | 数组、List\<T\>、Dictionary、HashSet、Tuple、LINQ（含 SQL 风格查询语法） |
+| 03-functions | 函数 | 表达式体方法、可选参数、params、out 参数、lambda、本地函数、泛型方法 |
+| 04-classes | 类 | class / record / struct、继承、接口、扩展方法、可空引用类型 |
+| 05-exceptions | 异常 | try/catch/finally、多 catch 块、throw、自定义异常 |
+| 06-files | 文件 I/O | File.WriteAllText / ReadAllText、FileInfo、目录操作、清理 |
+| 07-namespaces | 命名空间 | using、命名空间嵌套、NuGet 包管理、System.Text.Json |
+| 08-advanced | 高级特性 | async/await、泛型类、模式匹配、Span\<T\> |
+| 09-enum | 枚举 | 基本枚举、Flags 位标志、带 Description 的枚举 |
+
+## 怎么跑某一节
+
+打开 [Program.cs](Program.cs)，注释掉不需要的调用，只保留想跑的那一节。例如只跑基础语法：
+
+```csharp
+CSharp.Syntax.Basics.Run();
+// CSharp.Syntax.DataStructures.Run();
+// CSharp.Syntax.Functions.Run();
+// ...
+```
+
+然后 `dotnet run`。
+
+## 官方资源
+
+- [C# 交互式教程](https://learn.microsoft.com/zh-cn/dotnet/csharp/tour-of-csharp/)
+- [C# 语言参考](https://learn.microsoft.com/zh-cn/dotnet/csharp/language-reference/)

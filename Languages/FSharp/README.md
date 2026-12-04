@@ -1,42 +1,51 @@
-# F# 项目
+# F# 语法练习
 
-用 F# 创建的 6 种 .NET 项目，解决方案文件为 [FSharp.slnx](FSharp.slnx)。
+参考 Python 学习目录结构，按主题编号组织。F# 文件编译顺序很重要（前一个文件可以引用后一个文件里的内容不行），所以 [FSharp.fsproj](FSharp.fsproj) 里显式列出了每个目录的源文件。
 
-## 解决方案文件（slnx）
-
-[FSharp.slnx](FSharp.slnx) 是解决方案文件（`.sln` 的新格式），本质是一份项目清单，列出本目录的 6 个项目。作用：
-
-- IDE 打开它，一次加载全部项目，不用逐个打开文件夹
-- 对整组项目执行构建、测试等命令，如 `dotnet build FSharp.slnx`
-- 统一管理项目之间的引用关系
-
-它不影响项目独立运行：每个项目有自己的 `.fsproj`，单独也能编译、运行；删掉 slnx 不影响任何项目。
-
-## 项目说明
-
-- **Console**：[Console/Program.fs](Console/Program.fs)，控制台程序，输出 `Hello from F#`
-- **ClassLib**：[ClassLib/Library.fs](ClassLib/Library.fs)，类库，不能直接运行，供其他项目引用
-- **WebApi**：[WebApi/Program.fs](WebApi/Program.fs)，Web API 服务，模型在 `WebApi/WeatherForecast.fs`
-- **Mvc**：[Mvc/Program.fs](Mvc/Program.fs)，MVC 网站，页面在 `Mvc/Views/`
-- **Worker**：[Worker/Worker.fs](Worker/Worker.fs)，后台服务，按周期循环执行
-- **XUnit**：[XUnit/Tests.fs](XUnit/Tests.fs)，单元测试
-
-## 运行
-
-三种常用命令，按项目类型选：
-
-- `dotnet run --project <项目文件>`：**编译并启动程序**，用于有入口的可执行项目
-- `dotnet test <项目文件>`：**编译并跑测试用例**，用于 XUnit 等测试项目
-- `dotnet build <项目文件>`：**只编译不运行**，用于 ClassLib 等无入口项目
-
-示例：
+## 快速开始
 
 ```bash
-dotnet run --project Console/Console.fsproj
-dotnet test XUnit/XUnit.fsproj
-dotnet build ClassLib/ClassLib.fsproj
+cd Languages/FSharp
+dotnet run                       # 跑全部 9 节
+dotnet fsi                       # 交互式 REPL（推荐！一行一行试）
 ```
 
-## 为什么只有 6 个
+## 目录
 
-官方不提供 F# 版本的 Blazor、gRPC、WPF、WinForms、MAUI 模板，因此未创建。这不是漏建。
+| 目录 | 主题 | 核心内容 |
+|------|------|----------|
+| 01-basics | 基础语法 | let 绑定（不可变）、mutable、类型转换、管道符 `\|>`、模式匹配 |
+| 02-data-structures | 数据结构 | Array、List（不可变链表）、Map、Set、Tuple、List 模块函数 |
+| 03-functions | 函数 | 部分应用、高阶函数、递归、Option 代替 null、泛型函数 |
+| 04-classes | 类 | record、discriminated union、class（F# 少用）、Option |
+| 05-exceptions | 异常 | try/with、多异常匹配、raise |
+| 06-files | 文件 I/O | System.IO 读写、清理 |
+| 07-modules | 模块 | 调用其他 module、嵌套 module、NuGet |
+| 08-advanced | 高级特性 | async/Async、计算表达式（Option builder）、柯里化、Seq |
+| 09-enum | 枚举 | 基本枚举、Flags |
+
+## 怎么跑某一节
+
+打开 [Program.fs](Program.fs)，注释掉不需要的调用：
+
+```fsharp
+Basics.run ()
+// DataStructures.run ()
+// Functions.run ()
+```
+
+## F# 和 C# 的核心差异速查
+
+| 概念 | C# | F# |
+|------|----|----|
+| 变量 | `int x = 1;` 默认可变 | `let x = 1` **默认不可变** |
+| 分号 | 必须写 | 不用 |
+| 大括号 | 代码块边界 | **缩进**代替 |
+| 函数调用 | `add(2, 3)` | `add 2 3`（参数不用括号） |
+| null | 有 | **没有**（用 Option） |
+| 控制流 | if/for/switch | 同 + `match ... with` 模式匹配 |
+
+## 官方资源
+
+- [F# 快速入门](https://learn.microsoft.com/zh-cn/dotnet/fsharp/tour/)
+- [F# Interactive (fsi)](https://learn.microsoft.com/zh-cn/dotnet/fsharp/tools/fsharp-interactive/)

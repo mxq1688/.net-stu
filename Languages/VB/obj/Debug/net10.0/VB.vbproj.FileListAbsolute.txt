@@ -1,0 +1,15 @@
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/VB.GeneratedMSBuildEditorConfig.editorconfig
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/VB.AssemblyInfoInputs.cache
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/VB.AssemblyInfo.vb
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/VB.vbproj.CoreCompileInputs.cache
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/VB.sourcelink.json
+/Users/meng/stu/dotnet-stu/Languages/VB/bin/Debug/net10.0/VB
+/Users/meng/stu/dotnet-stu/Languages/VB/bin/Debug/net10.0/VB.deps.json
+/Users/meng/stu/dotnet-stu/Languages/VB/bin/Debug/net10.0/VB.runtimeconfig.json
+/Users/meng/stu/dotnet-stu/Languages/VB/bin/Debug/net10.0/VB.dll
+/Users/meng/stu/dotnet-stu/Languages/VB/bin/Debug/net10.0/VB.pdb
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/VB.dll
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/refint/VB.dll
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/VB.pdb
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/VB.genruntimeconfig.cache
+/Users/meng/stu/dotnet-stu/Languages/VB/obj/Debug/net10.0/ref/VB.dll

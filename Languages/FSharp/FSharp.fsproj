@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="01-basics/*.fs" />
+    <Compile Include="02-data-structures/*.fs" />
+    <Compile Include="03-functions/*.fs" />
+    <Compile Include="04-classes/*.fs" />
+    <Compile Include="05-exceptions/*.fs" />
+    <Compile Include="06-files/*.fs" />
+    <Compile Include="07-modules/*.fs" />
+    <Compile Include="08-advanced/*.fs" />
+    <Compile Include="09-enum/*.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>

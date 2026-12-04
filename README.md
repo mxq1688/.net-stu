@@ -42,3 +42,9 @@ C# 代码先编译成中间语言（CIL），运行时（CLR）再把它翻译�
 - `-f` 目标框架，如 `net8.0`
 - `--dry-run` 只预览，不生成文件
 - `dotnet new list` 查看所有模板；`dotnet new <模板> -h` 查看该模板参数
+
+## 本仓库结构
+
+- **[Languages/](Languages/)** — C# / F# / VB 三个 Console 练习项目，用来**学语法**。改 Program 文件，`dotnet run` 看结果，每目录有 README 带练习题
+- **[Projects/](Projects/)** — C#（11 种）/ F#（6 种）/ VB（5 种）的**模板实例**，每种项目类型一个，可以对照着看"webapi 模板长什么样"
+- **[NET技术文档-最终合并版.md](NET技术文档-最终合并版.md)** — 完整中文技术文档
