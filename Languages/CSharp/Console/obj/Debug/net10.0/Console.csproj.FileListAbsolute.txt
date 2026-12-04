@@ -1,0 +1,15 @@
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/bin/Debug/net10.0/Console
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/bin/Debug/net10.0/Console.deps.json
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/bin/Debug/net10.0/Console.runtimeconfig.json
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/bin/Debug/net10.0/Console.dll
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/bin/Debug/net10.0/Console.pdb
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/Console.GeneratedMSBuildEditorConfig.editorconfig
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/Console.AssemblyInfoInputs.cache
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/Console.AssemblyInfo.cs
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/Console.csproj.CoreCompileInputs.cache
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/Console.sourcelink.json
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/Console.dll
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/refint/Console.dll
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/Console.pdb
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/Console.genruntimeconfig.cache
+/Users/meng/stu/dotnet-stu/Languages/CSharp/Console/obj/Debug/net10.0/ref/Console.dll
